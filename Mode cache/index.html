@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode Cache</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>Mode Cache</h1>
+        <div class="nav-controls">
+            <button id="themeToggle">Light/Dark Mode</button>
+            <button id="logoutBtn" style="display:none;">Disconnect</button>
+        </div>
+    </nav>
+    <main>
+        <section id="authSection" class="glass-panel">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" alt="Abstract Premium Cover">
+            <h2>Access your cache</h2>
+            <form id="loginForm">
+                <input type="email" id="email" placeholder="Email Address">
+                <input type="password" id="password" placeholder="Password">
+                <button type="submit" class="primary-btn">Log in</button>
+                <p id="loginMessage"></p>
+            </form>
+        </section>
+        <section id="appSection" style="display:none;">
+            <div class="glass-panel header-card">
+                <p id="apiQuote" class="quote-text">Loading daily cache parameter...</p>
+                <div class="stats">Total Cached States: <span id="entryCount">0</span></div>
+            </div>
+            <div class="glass-panel avatar-panel">
+                <h3>Virtual You Preview</h3>
+                <div id="avatarContainer">
+                    <div id="humanAvatar">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arm left"></div>
+                        <div class="arm right"></div>
+                        <div class="leg left"></div>
+                        <div class="leg right"></div>
+                    </div>
+                </div>
+                <p id="currentModeLabel">Neutral</p>
+            </div>
+            <form id="vibeForm" class="glass-panel">
+                <input type="text" id="entryTitle" placeholder="Briefly describe your current state...">
+                <div class="input-group">
+                    <select id="moodSelect">
+<option value="Neutral / Autopilot" selected>Select Primary Mode...</option>
+<option value="Optimal / Flow State">Optimal / Flow State</option>
+<option value="Content / Peaceful">Content / Peaceful</option>
+<option value="Neutral / Autopilot">Neutral / Autopilot</option>
+<option value="Procrastinating">Procrastinating</option>
+<option value="Anxious / Overthinking">Anxious / Overthinking</option>
+<option value="Stressed / Overwhelmed">Stressed / Overwhelmed</option>
+<option value="Exhausted / Burnout">Exhausted / Burnout</option>
+</select>
+                </div>
+                <div class="form-section-title">Energy Level</div>
+                <div class="radio-group">
+                    <label><input type="radio" name="energy" value="Surging"> Surging</label>
+                    <label><input type="radio" name="energy" value="Balanced"> Balanced</label>
+                    <label><input type="radio" name="energy" value="Sluggish"> Sluggish</label>
+                    <label><input type="radio" name="energy" value="Drained"> Drained</label>
+                </div>
+                <div class="form-section-title">Contributing Factors(Today's activities)</div>
+                <div class="checkbox-group" id="factorsGroup">
+                    <label><input type="checkbox" value="Hydrated"> Hydrated</label>
+                    <label><input type="checkbox" value="Well Rested"> Well Rested</label>
+                    <label><input type="checkbox" value="Exercised"> Exercised</label>
+                    <label><input type="checkbox" value="Screen Overload"> Screen Overload</label>
+                    <label><input type="checkbox" value="Caffeine Rush"> Caffeine Rush</label>
+                    <label><input type="checkbox" value="Socialized"> Socialized</label>
+                    <label><input type="checkbox" value="Ate Junk Food"> Ate Junk Food</label>
+                    <label><input type="checkbox" value="Spent Time Outdoors"> Spent Time Outdoors</label>
+                </div>
+                <button type="submit" class="primary-btn"> State the Cache</button>
+                <p id="vibeMessage"></p>
+            </form>
+            <div id="cardsContainer"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Mode Cache</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
